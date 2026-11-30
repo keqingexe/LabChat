@@ -126,28 +126,7 @@ pub struct OutboxItem {
     pub text: Option<String>,
     pub file_path: Option<String>,
 }
-
-fn send_desktop_notification(app: &AppHandle, title: &str, body: &str) {
-    let should_notify = match app.get_webview_window("main") {
-        Some(win) => {
-            let visible = win.is_visible().unwrap_or(false);
-            let focused = win.is_focused().unwrap_or(false);
-            !visible || !focused
-        }
-        None => true,
-    };
-
-    if should_notify {
-        let preview: String = body.chars().take(100).collect();
-        let _ = app
-            .notification()
-            .builder()
-            .title(title)
-            .body(&preview)
-            .show();
-    }
-}
-
+fn send_desktop_notification(_app: &AppHandle, _title: &str, _body: &str) {}
 fn outbox_file_path() -> PathBuf {
     let dir = std::env::temp_dir().join("labchat_state");
     let _ = std::fs::create_dir_all(&dir);

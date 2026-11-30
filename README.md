@@ -214,4 +214,4 @@ npm run tauri build
 
 ---
 
-Copyright (C) 2026 ErikaItsumii (erikaitsumiexe) & Nanakusa (egehansimarikk) - Licensed under GNU GPL-3.0
+Copyright (C) 2026 Yuheng Keqing 神威 (keqingexe) & Nanakusa (egehansimarikk) - Licensed under GNU GPL-3.0
