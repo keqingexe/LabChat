@@ -53,17 +53,17 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          tagName: v0.1.4
-          releaseName: 'LabChat v0.1.4'
+          tagName: v1.1.4
+          releaseName: 'LabChat v1.1.4'
           releaseBody: |
-            ## 🛡️ LabChat v0.1.4
+            ## 🛡️ LabChat v1.1.4
 
             Windows (`.exe` / `.msi`) ve Linux (`.AppImage` / `.deb`) kurulum paketleri.
 
             ### Yenilikler ve Düzeltmeler
             - Çift masaüstü bildirimi sorununu önlemek için backend bildirimi devre dışı bırakıldı ve kullanılmayan bildirim importları temizlendi.
             - Proje lisansı **GNU GPL-3.0** olarak güncellendi ve dokümantasyon yenilendi.
-            - Tüm uygulama paket sürümleri `0.1.4` olarak eşitlendi.
+            - Tüm uygulama paket sürümleri `1.1.4` olarak eşitlendi.
           releaseDraft: false
           prerelease: false
           args: ${{ matrix.args }}
