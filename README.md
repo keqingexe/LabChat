@@ -211,3 +211,7 @@ npm run tauri dev
 ```bash
 npm run tauri build
 ```
+
+---
+
+Copyright (C) 2026 ErikaItsumii (erikaitsumiexe) & Nanakusa (egehansimarikk) - Licensed under GNU GPL-3.0
